@@ -1,1 +1,1 @@
-Welcome to the basic-release wiki!
+Welcome to the wutongchain wiki!
